@@ -1,0 +1,18 @@
+[project]
+name = "rvgl-launcher-cli"
+version = "0.1.23"
+description = "CLI launcher and package manager for RVGL (Re-Volt GL)"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+dependencies = [
+    "requests",
+    "packaging",
+]
+
+[project.scripts]
+rvgl-launcher-cli = "rvgl_launcher_cli:main"
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
