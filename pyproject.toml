@@ -4,7 +4,7 @@ version = "0.1.23"
 description = "CLI launcher and package manager for RVGL (Re-Volt GL)"
 readme = "README.md"
 requires-python = ">=3.8"
-license = { text = "MIT" }
+license = "MIT"
 dependencies = [
     "requests",
     "packaging",
@@ -12,6 +12,10 @@ dependencies = [
 
 [project.scripts]
 rvgl-launcher-cli = "rvgl_launcher_cli:main"
+
+[tool.setuptools]
+packages = ["rv_launcher", "rv_launcher.rvl_gui"]
+py-modules = ["rvgl_launcher_cli", "appdirs"]
 
 [build-system]
 requires = ["setuptools"]
